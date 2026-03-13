@@ -18,26 +18,29 @@ This is the easiest way to get the project running.
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/energy-forecast.git
+    git clone https://github.com/TusharB-07/Energy.git
     cd energy-forecast
     ```
 
-2.  **Create an environment file:**
-    Create a `.env` file in the `energy-forecast` directory and add your OpenWeatherMap API key:
-    ```
-    OPENWEATHER_API_KEY=your_api_key
-    ```
-
-3.  **Build and run with Docker Compose:**
+2.  **Build and run with Docker Compose:**
     ```bash
     docker-compose up --build
     ```
 
-4.  **Access the application:**
+3.  **Access the application:**
     -   Frontend: [http://localhost:3000](http://localhost:3000)
     -   Backend API: [http://localhost:8000/docs](http://localhost:8000/docs)
 
+## Environment Setup
+
+Create a `.env` file in the `energy-forecast` directory and add your OpenWeatherMap API key:
+```
+OPENWEATHER_API_KEY=your_api_key
+```
+
 ## Manual Setup
+
+**Note:** Before running the manual setup, make sure you have created the `.env` file as described in the Environment Setup section.
 
 If you prefer to run the project without Docker, follow these steps.
 
